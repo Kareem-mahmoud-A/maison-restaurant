@@ -59,7 +59,7 @@ Create `.env.local` in the project root, using `.env.example` as the template:
 
 ```env
 # The site's public URL (used for the sitemap and canonical URLs)
-NEXT_PUBLIC_SITE_URL=https://maison-restaurant.vercel.app
+NEXT_PUBLIC_SITE_URL=https://kareem-mahmoud-a.github.io/maison-restaurant
 ```
 
 ---

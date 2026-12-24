@@ -12,7 +12,7 @@ const cairo = Cairo({
   display: "swap",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://maison-restaurant.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://kareem-mahmoud-a.github.io/maison-restaurant";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

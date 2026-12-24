@@ -58,7 +58,7 @@ export default function HomePage() {
       latitude: 30.0599,
       longitude: 31.2223,
     },
-    url: process.env.NEXT_PUBLIC_SITE_URL || "https://maison-restaurant.vercel.app",
+    url: process.env.NEXT_PUBLIC_SITE_URL || "https://kareem-mahmoud-a.github.io/maison-restaurant",
     priceRange: "$$$",
     servesCuisine: ["Middle Eastern", "International", "Italian", "Grill"],
     openingHoursSpecification: [
