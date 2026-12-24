@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://kareem-mahmoud-a.github.io/maison-restaurant/sitemap.xml
