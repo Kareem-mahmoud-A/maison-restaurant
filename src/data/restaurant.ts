@@ -5,7 +5,7 @@ export const trustStats = [
   { value: "+10", label: "Years of excellence" },
   { value: "+50K", label: "Guests a year" },
   { value: "4.9/5", label: "Guest rating" },
-  { value: "+100", label: "Dishes created" },
+  { value: "41", label: "Dishes on the menu" },
 ] as const;
 
 export const aboutStory = {
