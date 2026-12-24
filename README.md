@@ -1,190 +1,182 @@
-# 🍽️ ميزون | Maison — موقع مطعم فاخر (Premium Restaurant Web Application)
+# 🍽️ Maison — premium restaurant website
 
-موقع إلكتروني متكامل وفاخر لمطعم راقٍ تم بناؤه باستخدام **Next.js (App Router)** و **TypeScript** و **Tailwind CSS**. صُمم هذا المشروع ليكون حلاً برمجياً متكاملاً وجاهزاً لإعادة الاستخدام والنشر كـ **White-Label Solution** لأي مطعم فاخر بسهولة تامة وبأعلى معايير الأداء والـ SEO وإمكانية الوصول (Accessibility).
-
----
-
-## 🌟 الميزات الرئيسية (Key Features)
-
-- 🎨 **تصميم فاخر وعصري (Premium UI/UX):** نظام ألوان داكن مع ألمس ذهبية أنيقة وانتقالات ناعمة تعكس فخامة الضيافة.
-- 📱 **متجوب 100% (Mobile-First Responsive):** تم اختباره ودعمه بالكامل عبر 9 Breakpoints مختلفة (320px حتى 1920px).
-- ♿ **إمكانية الوصول الشاملة (WCAG 2.1 AA Compliant):** دعم كامل للتنقل بأسهم ولوحة المفاتيح، ووسوم ARIA، ومراعاة تفضيل الحركة `prefers-reduced-motion`.
-- 🔍 **SEO متقدم وشامل (Search Engine Optimized):** ميتا مخصصة لكل صفحة، بطاقات OpenGraph وTwitter، وJSON-LD Structured Data من نوع `Restaurant` (بدون تقييمات مضللة)، مع توليد ديناميكي لـ `sitemap.xml` و `robots.txt`.
-- ⚡ **أداء فائق السرعة (Performance Optimized):** 0 Layout Shift (CLS 0.00)، صور Next.js محسنة بـ Priority وLazy Loading، وتحميل الخريطة بأسلوب **Click-to-Load** لتعزيز السرعة.
-- 💬 **تكامل الواتساب المباشر:** زر واتساب عائم دائري في الزاوية، وروابط محادثة مخصصة تنشئ رسالة تفاعلية تحتوي بيانات الحجز أو الاستفسار ديناميكياً.
-- 📋 **قائمة طعام تفاعلية:** 40 طبقاً فاخراً مقسمة على 8 فئات مع شريط تبويبات قابل للتمرير ودعم ARIA Tabs.
-- 🖼️ **معرض صور بـ Lightbox كامل:** شبكة Bento فاخرة مع نافذة تكبير (Lightbox) تفاعلية تدعم مفاتيح أسهم الكيبورد وحصر التركيز.
-- 📅 **نموذج حجز طاولات متكامل:** نموذج تفاعلي بحقول التحقق الفوري (Validation) وأرقام المحمول المصرية المجهزة ورسائل نجاح دقيقة.
+A complete website for a fine-dining restaurant, built with **Next.js (App Router)**, **TypeScript** and **Tailwind CSS**. It is written as a reusable white-label template: swap the restaurant's data and menu, and it is ready to deploy for another restaurant, with the same attention to performance, SEO and accessibility.
 
 ---
 
-## 🛠️ التقنيات المستخدمة (Tech Stack)
+## 🌟 What it does
 
-- **المحرك الرئيسي:** [Next.js](https://nextjs.org/) (أحدث نسخة استقرار - App Router)
-- **لغة البرمجة:** [TypeScript](https://www.typescriptlang.org/) (Strict Mode)
-- **مكتبة الواجهة:** [React](https://react.dev/)
-- **التنسيق والأنماط:** [Tailwind CSS](https://tailwindcss.com/)
-- **الخطوط:** [Cairo Font](https://fonts.google.com/specimen/Cairo) من Google Fonts
+- 🎨 **A dark, gold-accented room:** a warm palette, soft transitions and a layout built to feel like an evening rather than a menu.
+- 📱 **Mobile-first:** tested from 320px to 1920px across the usual breakpoints.
+- ♿ **Accessible (WCAG 2.1 AA):** keyboard navigation, ARIA labels, and respect for `prefers-reduced-motion`.
+- 🔍 **SEO:** per-page metadata, OpenGraph and Twitter cards, `Restaurant` JSON-LD (with no invented ratings), and generated `sitemap.xml` and `robots.txt`.
+- ⚡ **Fast:** no layout shift, optimised Next.js images with priority and lazy loading, and a map that loads only when clicked.
+- 💬 **WhatsApp:** a floating button, plus deep links that carry the booking details into the message.
+- 📋 **A real menu:** 41 dishes across eight categories, with a scrollable tab bar that behaves like ARIA tabs.
+- 🖼️ **Gallery with a lightbox:** a bento grid with a full-screen viewer that supports the arrow keys and traps focus.
+- 📅 **Reservations:** a form with inline validation, Egyptian mobile numbers, and a clear confirmation state.
 
 ---
 
-## 🚀 التثبيت والتشغيل المحلي (Getting Started)
+## 🛠️ Stack
 
-### 1. المتطلبات الأساسية
-تأكد من تثبيت [Node.js](https://nodejs.org/) الإصدار 18.0.0 أو أحدث.
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Language:** [TypeScript](https://www.typescriptlang.org/) (strict mode)
+- **UI:** [React](https://react.dev/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Type:** [Cairo](https://fonts.google.com/specimen/Cairo) from Google Fonts
 
-### 2. تثبيت الحزم (Installation)
+---
+
+## 🚀 Getting started
+
+### 1. Requirements
+Node.js 18.0.0 or newer.
+
+### 2. Install
 ```bash
-# الانتقال لمجلد المشروع
 cd maison-restaurant
-
-# تثبيت الحزم والمكتبات
 npm install
 ```
 
-### 3. التشغيل في وضع التطوير (Local Development)
+### 3. Development
 ```bash
 npm run dev
 ```
-افتح المتصفح على الرابط: `http://localhost:3000`
+Open `http://localhost:3000`.
 
-### 4. البناء والتشغيل للإنتاج (Production Build & Start)
+### 4. Production build
 ```bash
-# تجميع وبناء المشروع للإنتاج
 npm run build
-
-# تشغيل الخادم المحلي للإنتاج
 npm run start
 ```
 
 ---
 
-## ⚙️ متغيرات البيئة (Environment Variables)
+## ⚙️ Environment variables
 
-قم بإنشاء ملف `.env.local` في المجلد الرئيسي واستعن بالنموذج المرفق في `.env.example`:
+Create `.env.local` in the project root, using `.env.example` as the template:
 
 ```env
-# رابط النشر الرئيسي للموقع (مهم لإنشاء الـ Sitemap والـ Canonical URLs)
+# The site's public URL (used for the sitemap and canonical URLs)
 NEXT_PUBLIC_SITE_URL=https://maison-restaurant.vercel.app
 ```
 
 ---
 
-## 🎨 كيفية تخصيص المطعم (White-Label Customization Guide)
+## 🎨 Making it another restaurant
 
-تم فصل كافة بيانات المطعم وقوائمه عن المكونات البرمجية لتسهيل إعادة تخصيص الموقع لأي مطعم آخر خلال دقائق:
+All of the restaurant's data is kept out of the components, so the site can be re-pointed in minutes.
 
-### 1. تعديل بيانات التواصل والهوية العامة
-قم بتعديل ملف `src/config/restaurant.ts`:
+### 1. Identity and contact details
+Edit `src/config/restaurant.ts`:
 ```typescript
 export const restaurantConfig = {
-  name: "اسم المطعم | Name",
-  tagline: "الشعار اللفظي أو الوصف القصير للمطعم",
+  name: "Maison",
+  tagline: "Fine dining that pairs an old kitchen with a modern one",
   phone: "+201000000000",
-  whatsapp: "201000000000", // الرقم بدون علامة +
-  address: "عنوان المطعم الكامل هنا",
-  instagram: "رابط حساب انستجرام",
-  facebook: "رابط صفحة فيسبوك",
-  mapsUrl: "رابط Google Maps للاتجاهات المباشرة",
+  whatsapp: "201000000000", // digits only, no plus sign
+  address: "Nile Corniche, Zamalek, Cairo, Egypt",
+  instagram: "https://instagram.com/…",
+  facebook: "https://facebook.com/…",
+  mapsUrl: "https://maps.google.com/?q=…",
   openingHours: {
-    satToThu: "12:00 م - 12:00 ص",
-    friday: "01:00 م - 01:00 ص",
+    satToThu: "12:00 pm - 12:00 am",
+    friday: "1:00 pm - 1:00 am",
   },
 };
 ```
 
-### 2. تعديل وتحديث قائمة الطعام (Menu)
-تعديل ملف `src/data/menu.ts`:
-- يمكن إضافة أو تعديل الأطباق في مصفوفة `menuItems`.
-- تأكد أن خاصية `category` تطابق إحدى الفئات الثمانية المعرفة في `src/lib/constants.ts` ("المقبلات"، "السلطات"، "الأطباق الرئيسية"، "المشاوي"، "البيتزا"، "البرجر"، "الحلويات"، "المشروبات").
+### 2. The menu
+Edit `src/data/menu.ts`:
+- Add or change dishes in the `menuItems` array.
+- The `category` value must match one of the eight categories defined in `src/lib/constants.ts` (`Starters`, `Salads`, `Mains`, `Grills`, `Pizza`, `Burgers`, `Desserts`, `Beverages`).
 
-### 3. تعديل نظام الألوان (Theme Colors)
-قم بتعديل متغيرة الألوان الرئيسية في `src/app/globals.css`:
+### 3. Colours
+Edit the theme variables in `src/app/globals.css`:
 ```css
 :root {
-  --background: #0F0F0F; /* لون الخلفية الرئيسي */
-  --surface: #171717;    /* لون خلفية البطاقات والكروت */
-  --primary: #C9A227;    /* اللون الأساسي التمييزي (الذهبي) */
-  --foreground: #FFFFFF; /* لون النصوص الرئيسية */
-  --muted: #A3A3A3;      /* لون النصوص الثانوية */
-  --border: #2A2A2A;     /* لون الحدود والفاصل */
+  --background: #0F0F0F; /* page background */
+  --surface: #171717;    /* cards and panels */
+  --primary: #C9A227;    /* the accent (gold) */
+  --foreground: #FFFFFF; /* body text */
+  --muted: #A3A3A3;      /* secondary text */
+  --border: #2A2A2A;     /* rules and borders */
 }
 ```
 
-### 4. تغيير الصور ومصادرها (Images & Assets)
-- لتبديل صور معرض الصور، قم بتعديل مصفوفة `galleryImages` في `src/data/gallery.ts`.
-- إذا قمت باستخدام دومين صور خارجي جديد غير Unsplash، قم بإضافته في ملف `next.config.ts` تحت `images.remotePatterns`.
+### 4. Images
+- To change the gallery, edit the `galleryImages` array in `src/data/gallery.ts`.
+- If you use an image host other than Unsplash, add it under `images.remotePatterns` in `next.config.ts`.
 
-### 5. تعديل خريطة Google Maps التفاعلية
-- خريطة الموقع تعتمد تقنية **Click-to-Load** في `src/components/contact/GoogleMap.tsx`.
-- يمكنك استبدال رابط الـ `embedUrl` بداخل `GoogleMap.tsx` برابط التضمين الخاص بفرع مطعمك الجديد من Google Maps.
+### 5. The map
+- The map uses click-to-load in `src/components/contact/GoogleMap.tsx`.
+- Replace the `embedUrl` in that file with the embed link for the new address.
 
 ---
 
-## 📁 بنية المشروع والمجلدات (Project Structure)
+## 📁 Project structure
 
 ```
 maison-restaurant/
 ├── src/
-│   ├── app/                    # صفحات Next.js App Router والمسارات الـ 9
-│   │   ├── about/              # صفحة عن المطعم
-│   │   ├── contact/            # صفحة اتصل بنا والمعلومات الخريطة
-│   │   ├── gallery/            # صفحة معرض الصور والـ Lightbox
-│   │   ├── menu/               # صفحة قائمة الطعام الكاملة
-│   │   ├── reservation/        # صفحة نموذج الحجز
-│   │   ├── globals.css         # أنماط Global وتكوين Tailwind الألوان
-│   │   ├── layout.tsx          # الهيكل الجذري والميتا العامة
-│   │   ├── page.tsx            # الصفحة الرئيسية والـ JSON-LD
-│   │   ├── robots.ts           # توليد ملف robots.txt تلقائياً
-│   │   └── sitemap.ts          # توليد ملف sitemap.xml تلقائياً
-│   ├── components/             # المكونات البرمجية مقسمة دلالياً
-│   │   ├── contact/            # مكونات قنوات التواصل والخريطة التفاعلية
-│   │   ├── footer/             # مكون الـ Footer السفلي الشامل
-│   │   ├── gallery/            # شبكة Bento Grid ومكون الـ Lightbox
-│   │   ├── hero/               # مكون البن الرئيسي Hero
-│   │   ├── layout/             # أقسام الصفحة الرئيسية (About, Chef, Trust, FAQ)
-│   │   ├── menu/               # أطباق القائمة وتبويبات التصفية
-│   │   ├── navigation/         # Navbar وقائمة الموبايل الجانبية
-│   │   ├── reservation/        # نموذج الحجز وبنر الحجز التفاعلي
-│   │   └── ui/                 # مكونات UI العامة (كروت، مطويات، زر واتساب عائم)
-│   ├── config/                 # إعدادات بيانات المطعم العامة (restaurant.ts)
-│   ├── data/                   # بيانات الأطباق والقوائم والمعرض والشهادات
-│   ├── lib/                    # وظائف المساعدة العامة والواتساب
-│   └── types/                  # تعريفات TypeScript المنظمة
-├── public/                     # الملفات الثابتة والـ Favicon
-├── .env.example                # نموذج متغيرات البيئة
-├── next.config.ts              # إعدادات Next.js وصلاحيات الصور
-├── tailwind.config.ts          # إعدادات وتخصيصات Tailwind
-├── tsconfig.json               # إعدادات strict لـ TypeScript
-└── README.md                   # التوثيق الشامل للمشروع
+│   ├── app/                    # App Router pages and routes
+│   │   ├── about/              # about the restaurant
+│   │   ├── contact/            # contact details and the map
+│   │   ├── gallery/            # gallery and lightbox
+│   │   ├── menu/               # the full menu
+│   │   ├── reservation/        # the booking form
+│   │   ├── globals.css         # global styles and the Tailwind theme
+│   │   ├── layout.tsx          # root layout and shared metadata
+│   │   ├── page.tsx            # home page and JSON-LD
+│   │   ├── robots.ts           # generates robots.txt
+│   │   └── sitemap.ts          # generates sitemap.xml
+│   ├── components/             # components, grouped by role
+│   │   ├── contact/            # contact cards and the map
+│   │   ├── footer/             # the footer
+│   │   ├── gallery/            # bento grid and lightbox
+│   │   ├── hero/               # the opening screen
+│   │   ├── layout/             # home page sections (about, chef, trust, FAQ)
+│   │   ├── menu/               # dish cards and category tabs
+│   │   ├── navigation/         # navbar and mobile menu
+│   │   ├── reservation/        # booking form and booking banner
+│   │   └── ui/                 # shared pieces (cards, accordion, WhatsApp button)
+│   ├── config/                 # the restaurant's own settings
+│   ├── data/                   # dishes, gallery, testimonials, FAQs
+│   ├── lib/                    # helpers and the WhatsApp link builder
+│   └── types/                  # TypeScript types
+├── public/                     # static files and the favicon
+├── .env.example                # environment template
+├── next.config.ts              # Next.js config and image hosts
+├── tsconfig.json               # strict TypeScript config
+└── README.md
 ```
 
 ---
 
-## 🌐 النشر على Vercel (Deployment Guide)
+## 🌐 Deploying to Vercel
 
-المشروع جاهز ومُصمم للنشر المباشر بنسبة 100% على منصة **Vercel**:
+The project is ready to deploy as it stands:
 
-1. قُم برفع المشروع على حسابك في GitHub / GitLab / Bitbucket.
-2. توجه إلى لوحة تحكم [Vercel](https://vercel.com/) وانقر على **Add New Project**.
-3. اختر المستودع الخاص بالمشروع.
-4. في قسم **Environment Variables**، قم بإضافة المتغير:
-   - `NEXT_PUBLIC_SITE_URL` = `https://your-custom-domain.com`
-5. اضغط على **Deploy**. سيقوم Vercel بتجميع المشروع وتوليد كل المسارات الاستاتيكية تلقائياً وبأقصى سرعة.
+1. Push the repository to GitHub, GitLab or Bitbucket.
+2. In [Vercel](https://vercel.com/), choose **Add New Project**.
+3. Select the repository.
+4. Under **Environment Variables**, add `NEXT_PUBLIC_SITE_URL` with the public URL.
+5. Press **Deploy**. Vercel builds the project and generates the static routes.
 
 ---
 
-## 📑 الأوامر المتاحة (Commands Reference)
+## 📑 Commands
 
-| الأمر | الوصف |
+| Command | What it does |
 | :--- | :--- |
-| `npm run dev` | تشغيل خادم التطوير المحلي مع خاصية الـ Hot Reloading. |
-| `npm run build` | بناء وتجميع المشروع كـ Static Production Build جاهز للرفع. |
-| `npm run start` | تشغيل خادم الإنتاج المحلي بعد عملية البناء. |
-| `npm run lint` | إجراء فحص الشفرة البرمجية والتأكد من مطابقة قواعد ESLint. |
+| `npm run dev` | Local development server with hot reloading. |
+| `npm run build` | A production build. |
+| `npm run start` | Serve the production build locally. |
+| `npm run lint` | Run ESLint. |
 
 ---
 
-## 📜 الترخيص والدعم (Resell & White-label License)
+## 📜 Licence and reuse
 
-هذا المشروع مُصمم وجاهز بالكامل للعرض والبيع التجاري المباشر لأي مطعم (Production-Ready). جميع البيانات والحقول والأنماط قابلة للتعديل والعديد من الخدمات مدمجة ومجهزة مسبقاً.
+The project is built to be handed to a restaurant and used commercially. All content lives in data files and the restaurant config, so a new restaurant is a data change rather than a code change.

@@ -5,10 +5,10 @@ import { createWhatsAppUrl } from "@/lib/whatsapp";
 
 export function WhatsAppFloatingButton() {
   const [isHovered, setIsHovered] = useState<boolean>(false);
-  const whatsappUrl = createWhatsAppUrl("مرحباً، أريد التواصل والاستفسار من موقع مطعم ميزون");
+  const whatsappUrl = createWhatsAppUrl("Hello, I would like to ask about Maison");
 
   return (
-    <div className="fixed bottom-6 left-6 z-40 flex items-center space-x-3 space-x-reverse">
+    <div className="fixed bottom-6 left-6 z-40 flex items-center space-x-3">
       
       {/* Hover Tooltip Box */}
       <div
@@ -18,7 +18,7 @@ export function WhatsAppFloatingButton() {
             : "opacity-0 translate-x-2"
         }`}
       >
-        <span>تواصل معنا مباشرة عبر الواتساب</span>
+        <span>Message us on WhatsApp</span>
       </div>
 
       {/* Floating Action Button */}
@@ -26,7 +26,7 @@ export function WhatsAppFloatingButton() {
         href={whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="تواصل معنا عبر الواتساب"
+        aria-label="Message us on WhatsApp"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
         className="w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-xl shadow-emerald-500/25 flex items-center justify-center transition-all duration-300 hover:scale-110 active:scale-95 border-2 border-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"

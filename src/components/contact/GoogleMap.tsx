@@ -19,9 +19,9 @@ export function GoogleMap() {
         {isLoaded ? (
           <iframe
             src={embedUrl}
-            title="خريطة موقع مطعم ميزون"
+            title="Map of Maison"
             loading="lazy"
-            aria-label="خريطة التفاعل المباشر لموقع المطعم"
+            aria-label="Interactive map of the restaurant"
             className="w-full h-full border-0 rounded-3xl animate-in fade-in duration-500"
             allowFullScreen
           />
@@ -32,7 +32,7 @@ export function GoogleMap() {
             {/* Background Graphic */}
             <Image
               src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=1000&auto=format&fit=crop"
-              alt="صورة تعبيرية لموقع مطعم ميزون على الخريطة"
+              alt="Map showing where Maison is"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover object-center opacity-20 filter blur-xs"
@@ -48,7 +48,7 @@ export function GoogleMap() {
               </div>
 
               <div className="space-y-1">
-                <h3 className="text-lg font-bold text-foreground">موقع المطعم التفاعلي</h3>
+                <h3 className="text-lg font-bold text-foreground">The map</h3>
                 <p className="text-xs text-muted leading-relaxed">
                   {restaurantConfig.address}
                 </p>
@@ -59,7 +59,7 @@ export function GoogleMap() {
                 onClick={() => setIsLoaded(true)}
                 className="w-full px-6 py-3.5 rounded-xl text-sm font-bold bg-primary text-background hover:bg-primary/95 hover:shadow-lg hover:shadow-primary/20 transition-all duration-300 active:scale-[0.98] shadow-md"
               >
-                عرض الخريطة التفاعلية
+                Load the map
               </button>
             </div>
 
@@ -74,9 +74,9 @@ export function GoogleMap() {
           href={restaurantConfig.mapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center px-6 py-3 rounded-xl text-xs sm:text-sm font-bold bg-surface/80 hover:bg-surface text-foreground border border-border/80 hover:border-primary/50 transition-all backdrop-blur-sm active:scale-[0.98] space-x-2 space-x-reverse"
+          className="inline-flex items-center justify-center px-6 py-3 rounded-xl text-xs sm:text-sm font-bold bg-surface/80 hover:bg-surface text-foreground border border-border/80 hover:border-primary/50 transition-all backdrop-blur-sm active:scale-[0.98] space-x-2"
         >
-          <span>افتح في تطبيق Google Maps للحصول على الاتجاهات</span>
+          <span>Open in Google Maps for directions</span>
           <span>↗</span>
         </a>
       </div>

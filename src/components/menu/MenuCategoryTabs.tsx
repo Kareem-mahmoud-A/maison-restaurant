@@ -9,15 +9,15 @@ interface MenuCategoryTabsProps {
 }
 
 const CATEGORY_TABS = [
-  { id: "all", label: "الكل" },
-  { id: "المقبلات", label: "المقبلات" },
-  { id: "السلطات", label: "السلطات" },
-  { id: "الأطباق الرئيسية", label: "الأطباق الرئيسية" },
-  { id: "المشاوي", label: "المشاوي" },
-  { id: "البيتزا", label: "البيتزا" },
-  { id: "البرجر", label: "البرجر" },
-  { id: "الحلويات", label: "الحلويات" },
-  { id: "المشروبات", label: "المشروبات" },
+  { id: "all", label: "All" },
+  { id: "Starters", label: "Starters" },
+  { id: "Salads", label: "Salads" },
+  { id: "Mains", label: "Mains" },
+  { id: "Grills", label: "Grills" },
+  { id: "Pizza", label: "Pizza" },
+  { id: "Burgers", label: "Burgers" },
+  { id: "Desserts", label: "Desserts" },
+  { id: "Beverages", label: "Beverages" },
 ] as const;
 
 export function MenuCategoryTabs({ items }: MenuCategoryTabsProps) {
@@ -63,8 +63,8 @@ export function MenuCategoryTabs({ items }: MenuCategoryTabsProps) {
       <div className="flex items-center justify-start sm:justify-center overflow-x-auto pb-2 scrollbar-none no-scrollbar">
         <div
           role="tablist"
-          aria-label="فئات قائمة الطعام"
-          className="inline-flex items-center p-1.5 rounded-2xl bg-surface/90 border border-border/80 shadow-inner space-x-1.5 space-x-reverse min-w-max"
+          aria-label="Menu categories"
+          className="inline-flex items-center p-1.5 rounded-2xl bg-surface/90 border border-border/80 shadow-inner space-x-1.5 min-w-max"
         >
           {CATEGORY_TABS.map((tab, idx) => {
             const isActive = activeTab === tab.id;
@@ -99,10 +99,10 @@ export function MenuCategoryTabs({ items }: MenuCategoryTabsProps) {
       {/* Item Counter Info */}
       <div className="flex items-center justify-between px-2 text-xs sm:text-sm text-muted border-b border-border/40 pb-4">
         <span>
-          عرض <strong className="text-primary font-bold">{filteredItems.length}</strong> طبقاً
+          Showing <strong className="text-primary font-bold">{filteredItems.length}</strong> dishes
         </span>
         <span className="hidden sm:inline">
-          {activeTab === "all" ? "جميع الأطباق" : `فئة: ${activeTab}`}
+          {activeTab === "all" ? "All dishes" : `Category: ${activeTab}`}
         </span>
       </div>
 
@@ -121,8 +121,8 @@ export function MenuCategoryTabs({ items }: MenuCategoryTabsProps) {
           </div>
         ) : (
           <div className="text-center py-20 bg-surface/40 rounded-3xl border border-border/50 space-y-3">
-            <h3 className="text-xl font-bold text-foreground">لا تتوفر أطباق حالياً في هذه الفئة</h3>
-            <p className="text-sm text-muted">يرجى اختيار فئة أخرى من شريط التبويبات أعلاه.</p>
+            <h3 className="text-xl font-bold text-foreground">No dishes in this category yet</h3>
+            <p className="text-sm text-muted">Choose another category from the tabs above.</p>
           </div>
         )}
       </div>

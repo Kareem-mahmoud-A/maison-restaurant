@@ -78,7 +78,7 @@ export function MobileMenu({
       className="fixed inset-0 z-50 md:hidden flex flex-col bg-background/98 backdrop-blur-2xl transition-all duration-300 animate-in fade-in"
       role="dialog"
       aria-modal="true"
-      aria-label="قائمة التنقل الرئيسي"
+      aria-label="Main navigation"
       ref={menuRef}
       onKeyDown={handleKeyDownFocusTrap}
     >
@@ -96,7 +96,7 @@ export function MobileMenu({
         <button
           ref={closeButtonRef}
           onClick={onClose}
-          aria-label="إغلاق القائمة"
+          aria-label="Close the menu"
           className="p-2 rounded-lg text-muted hover:text-foreground hover:bg-surface transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
         >
           <svg
@@ -151,7 +151,7 @@ export function MobileMenu({
           onClick={onClose}
           className="w-full flex items-center justify-center py-3.5 px-6 rounded-lg bg-primary text-background font-bold text-lg hover:opacity-95 transition-all shadow-md shadow-primary/20 text-center"
         >
-          احجز طاولتك الآن
+          Book a table
         </Link>
 
         <div className="flex items-center justify-between text-xs text-muted pt-2">

@@ -9,13 +9,13 @@ export function TestimonialsSection() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16 space-y-2">
           <span className="text-xs sm:text-sm font-semibold text-primary tracking-widest uppercase">
-            انطباعات الزوار
+            Guest impressions
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-foreground tracking-tight">
-            آراء عملائنا
+            What guests say
           </h2>
           <p className="text-sm sm:text-base text-muted font-normal leading-relaxed">
-            نعتز بتجارب ضيوفنا وانطباعاتهم حول جودة الضيافة، الفخامة، ومذاق أطباق ميزون الفاخرة.
+            What people write after an evening here, unedited.
           </p>
         </div>
 

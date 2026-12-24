@@ -12,13 +12,13 @@ export function FeaturedMenu() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16 space-y-3">
           <span className="text-xs sm:text-sm font-semibold text-primary tracking-widest uppercase">
-            قائمة الطعام
+            The menu
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-foreground tracking-tight">
-            اختياراتنا المميزة
+            What we are known for
           </h2>
           <p className="text-sm sm:text-base text-muted font-normal leading-relaxed">
-            تذوق أشهر أطباقنا الفاخرة المعدة يدويًا بأيدي أمهر الطهاة لتقديم تجربة طعام تليق بضيوفنا.
+            Six plates people come back for, cooked to order in one kitchen.
           </p>
         </div>
 
@@ -35,7 +35,7 @@ export function FeaturedMenu() {
             href="/menu"
             className="inline-flex items-center justify-center px-8 py-3.5 rounded-xl text-base font-bold bg-surface hover:bg-surface/80 text-foreground border border-border/80 hover:border-primary/50 transition-all duration-300 shadow-md active:scale-[0.98]"
           >
-            استكشف القائمة الكاملة
+            See the full menu
           </Link>
         </div>
 

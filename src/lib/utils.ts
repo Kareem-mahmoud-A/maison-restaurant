@@ -1,4 +1,4 @@
-export function formatPrice(price: number, currency: string = "ج.م"): string {
+export function formatPrice(price: number, currency: string = "EGP"): string {
   return `${price.toLocaleString("ar-EG")} ${currency}`;
 }
 

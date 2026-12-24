@@ -19,13 +19,13 @@ export function FAQSection() {
         {/* Section Header */}
         <div className="text-center mb-12 sm:mb-16 space-y-2">
           <span className="text-xs sm:text-sm font-semibold text-primary tracking-widest uppercase">
-            إجابات وحقائق
+            Practical answers
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-foreground tracking-tight">
-            الأسئلة الشائعة
+            Common questions
           </h2>
           <p className="text-sm sm:text-base text-muted font-normal leading-relaxed max-w-xl mx-auto">
-            كل ما تود معرفته حول الحجز، خدمة الفاليه، الأجواء، ومواعيد استقبال ضيوفنا الكرام.
+            Booking, parking, the room, the dress code and the hours.
           </p>
         </div>
 

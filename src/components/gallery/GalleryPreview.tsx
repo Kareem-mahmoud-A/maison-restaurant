@@ -13,13 +13,13 @@ export function GalleryPreview() {
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-12 sm:mb-16 space-y-2">
           <span className="text-xs sm:text-sm font-semibold text-primary tracking-widest uppercase">
-            معرض الصور
+            Gallery
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-foreground tracking-tight">
-            لمحة من أجوائنا
+            A look at the room
           </h2>
           <p className="text-sm sm:text-base text-muted font-normal leading-relaxed">
-            استمتع بمشاهدة أجوائنا الساحرة، تفاصيل الديكور الراقية، ولحظات الطهي المميزة في ميزون.
+            The dining rooms, the terrace and the plates, photographed on a normal evening.
           </p>
         </div>
 
@@ -71,7 +71,7 @@ export function GalleryPreview() {
             href="/gallery"
             className="inline-flex items-center justify-center px-8 py-3.5 rounded-xl text-base font-bold bg-surface hover:bg-surface/80 text-foreground border border-border/80 hover:border-primary/50 transition-all duration-300 shadow-md active:scale-[0.98]"
           >
-            استكشف المعرض الكامل
+            See the full gallery
           </Link>
         </div>
 

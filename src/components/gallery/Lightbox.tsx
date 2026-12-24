@@ -13,11 +13,11 @@ interface LightboxProps {
 }
 
 const CATEGORY_NAMES_MAP: Record<string, string> = {
-  food: "الأطباق",
-  interior: "الأجواء الداخلية",
-  chef: "الشيف",
-  customers: "الضيوف",
-  exterior: "الواجهة الخارجية",
+  food: "Dishes",
+  interior: "Interiors",
+  chef: "The kitchen",
+  customers: "Guests",
+  exterior: "Exterior",
 };
 
 export function Lightbox({
@@ -98,7 +98,7 @@ export function Lightbox({
       ref={modalRef}
       role="dialog"
       aria-modal="true"
-      aria-label={`عرض الصورة: ${currentImage.alt}`}
+      aria-label={`View photograph: ${currentImage.alt}`}
       onKeyDown={handleKeyDownFocusTrap}
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose();
@@ -107,19 +107,19 @@ export function Lightbox({
     >
       {/* Top Action Bar */}
       <div className="flex items-center justify-between text-white border-b border-white/10 pb-4 z-10">
-        <div className="flex items-center space-x-3 space-x-reverse text-xs sm:text-sm font-semibold">
+        <div className="flex items-center space-x-3 text-xs sm:text-sm font-semibold">
           <span className="px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/30">
             {CATEGORY_NAMES_MAP[currentImage.category] || currentImage.category}
           </span>
           <span className="text-white/70">
-            {currentIndex + 1} من {images.length}
+            {currentIndex + 1} of {images.length}
           </span>
         </div>
 
         <button
           ref={closeButtonRef}
           onClick={onClose}
-          aria-label="إغلاق المعرض"
+          aria-label="Close the gallery"
           className="p-2.5 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -134,7 +134,7 @@ export function Lightbox({
         {/* Previous Button (Right arrow in RTL) */}
         <button
           onClick={handlePrev}
-          aria-label="الصورة السابقة"
+          aria-label="Previous photograph"
           className="absolute right-2 sm:right-6 z-20 p-3 rounded-full bg-black/50 hover:bg-primary text-white hover:text-background border border-white/20 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-95"
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -157,7 +157,7 @@ export function Lightbox({
         {/* Next Button (Left arrow in RTL) */}
         <button
           onClick={handleNext}
-          aria-label="الصورة التالية"
+          aria-label="Next photograph"
           className="absolute left-2 sm:left-6 z-20 p-3 rounded-full bg-black/50 hover:bg-primary text-white hover:text-background border border-white/20 transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-95"
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">

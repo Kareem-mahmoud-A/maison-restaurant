@@ -2,7 +2,7 @@ import Link from "next/link";
 import { createWhatsAppUrl } from "@/lib/whatsapp";
 
 export function ReservationCTA() {
-  const whatsappUrl = createWhatsAppUrl("مرحباً، أريد حجز طاولة في مطعم ميزون");
+  const whatsappUrl = createWhatsAppUrl("Hello, I would like to book a table at Maison");
 
   return (
     <section className="py-16 sm:py-24 bg-background relative z-10 overflow-hidden">
@@ -19,19 +19,19 @@ export function ReservationCTA() {
           <div className="max-w-3xl mx-auto space-y-6">
             
             {/* Pill Tag */}
-            <div className="inline-flex items-center space-x-2 space-x-reverse px-4 py-1.5 rounded-full bg-primary/10 border border-primary/30 text-primary text-xs sm:text-sm font-semibold tracking-wide backdrop-blur-sm">
+            <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-primary/10 border border-primary/30 text-primary text-xs sm:text-sm font-semibold tracking-wide backdrop-blur-sm">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              <span>الحجز المباشر</span>
+              <span>Reservations</span>
             </div>
 
             {/* Section H2 Title */}
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-foreground tracking-tight leading-tight">
-              احجز طاولتك لتجربة طعام استثنائية
+              Book a table for a long evening
             </h2>
 
             {/* Subtitle */}
             <p className="text-base sm:text-lg text-muted font-normal leading-relaxed text-balance max-w-2xl mx-auto">
-              تذوق أنقى النكهات المبتكرة في أجواء دافئة مفعمة بالفخامة والخصوصية. نوصي بالحجز المسبق لضمان توفر طاولتكم المفضلة.
+              We recommend booking ahead, especially at weekends, so the table you want is waiting.
             </p>
 
             {/* Buttons Row */}
@@ -42,7 +42,7 @@ export function ReservationCTA() {
                 href="/reservation"
                 className="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-bold bg-primary text-background hover:bg-primary/95 hover:shadow-xl hover:shadow-primary/30 transition-all duration-300 active:scale-[0.98] text-center"
               >
-                احجز طاولة الآن
+                Book a table
               </Link>
 
               {/* Secondary WhatsApp Button */}
@@ -50,9 +50,9 @@ export function ReservationCTA() {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-bold bg-surface/80 hover:bg-surface text-foreground border border-border/80 hover:border-primary/50 transition-all duration-300 backdrop-blur-md active:scale-[0.98] text-center inline-flex items-center justify-center space-x-2 space-x-reverse"
+                className="w-full sm:w-auto px-8 py-4 rounded-xl text-base font-bold bg-surface/80 hover:bg-surface text-foreground border border-border/80 hover:border-primary/50 transition-all duration-300 backdrop-blur-md active:scale-[0.98] text-center inline-flex items-center justify-center space-x-2"
               >
-                <span>احجز عبر واتساب</span>
+                <span>Book on WhatsApp</span>
               </a>
 
             </div>

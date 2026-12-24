@@ -1,22 +1,22 @@
 export const NAV_LINKS = [
-  { href: "/", label: "الرئيسية" },
-  { href: "/menu", label: "قائمة الطعام" },
-  { href: "/about", label: "عن المطعم" },
-  { href: "/gallery", label: "معرض الصور" },
-  { href: "/reservation", label: "الحجز" },
-  { href: "/contact", label: "اتصل بنا" },
+  { href: "/", label: "Home" },
+  { href: "/menu", label: "Menu" },
+  { href: "/about", label: "About" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/reservation", label: "Reservations" },
+  { href: "/contact", label: "Contact" },
 ] as const;
 
 export const MENU_CATEGORIES = [
-  { id: "all", name: "الكل" },
-  { id: "starters", name: "المقبلات" },
-  { id: "salads", name: "السلطات" },
-  { id: "mains", name: "الأطباق الرئيسية" },
-  { id: "grills", name: "المشاوي" },
-  { id: "pizza", name: "البيتزا" },
-  { id: "burgers", name: "البرجر" },
-  { id: "desserts", name: "الحلويات" },
-  { id: "beverages", name: "المشروبات" },
+  { id: "all", name: "All" },
+  { id: "starters", name: "Starters" },
+  { id: "salads", name: "Salads" },
+  { id: "mains", name: "Mains" },
+  { id: "grills", name: "Grills" },
+  { id: "pizza", name: "Pizza" },
+  { id: "burgers", name: "Burgers" },
+  { id: "desserts", name: "Desserts" },
+  { id: "beverages", name: "Beverages" },
 ] as const;
 
 export const UI_TRANSITIONS = {

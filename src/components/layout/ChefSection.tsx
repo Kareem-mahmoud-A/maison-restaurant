@@ -35,7 +35,7 @@ export function ChefSection() {
                     {chefData.title}
                   </span>
                 </div>
-                <div className="inline-flex items-center space-x-2 space-x-reverse px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-xs font-semibold text-primary self-start sm:self-auto">
+                <div className="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/20 text-xs font-semibold text-primary self-start sm:self-auto">
                   <span>{chefData.experience}</span>
                 </div>
               </div>
@@ -69,7 +69,7 @@ export function ChefSection() {
             <div className="relative h-[380px] sm:h-[460px] lg:h-[520px] w-full rounded-3xl overflow-hidden border border-border/80 shadow-2xl shadow-black/50 group">
               <Image
                 src={chefData.image}
-                alt={`صورة ${chefData.name} في مطبخ ميزون`}
+                alt={`${chefData.name} in the Maison kitchen`}
                 fill
                 sizes="(max-width: 1024px) 100vw, 40vw"
                 className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"

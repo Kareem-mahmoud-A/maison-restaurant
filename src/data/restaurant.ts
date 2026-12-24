@@ -2,38 +2,38 @@ import { Testimonial, FAQItem } from "@/types";
 import { restaurantConfig } from "@/config/restaurant";
 
 export const trustStats = [
-  { value: "+10", label: "سنوات من التميز" },
-  { value: "+50K", label: "عميل سعيد سنوياً" },
-  { value: "4.9/5", label: "تقييم الزوار" },
-  { value: "+100", label: "طبق فاخر مبتكر" },
+  { value: "+10", label: "Years of excellence" },
+  { value: "+50K", label: "Guests a year" },
+  { value: "4.9/5", label: "Guest rating" },
+  { value: "+100", label: "Dishes created" },
 ] as const;
 
 export const aboutStory = {
-  eyebrow: "قصتنا وعراقتنا",
-  title: "منذ 2016، نبتكر تجارب طهي تلامس الحواس وتدوم في الذاكرة",
+  eyebrow: "Our story",
+  title: "Since 2016, cooking that reaches the senses and stays in the memory",
   paragraphs: [
-    "بدأت رحلة ميزون في عام 2016 برؤية طموحة لتقديم مفهوم جديد للضيافة الرفيعة، حيث يجتمع المذاق الأصيل مع أحدث تقنيات الطهي العالمي في أجواء دافئة مفعمة بالفخامة.",
-    "نلتزم يومياً باختيار أنقى المكونات الموسمية الطازجة وتحضيرها بشغف وحرفية عالية، لنقدم لضيوفنا أطباقاً تتجاوز مجرد وجبة طعام لتصبح رحلة حسية فريدة تجسد كرم الضيافة وعمق الأصالة.",
+    "Maison began in 2016 with an ambitious idea: a new kind of fine hospitality, where an old palate meets modern technique in a warm room.",
+    "Every day we choose the freshest seasonal produce and prepare it with care, so that a plate here is more than a meal. The evening is the point, not only the food.",
   ],
   highlights: [
-    { title: "مكونات طازجة يومياً", desc: "اختيار يومي لأجود المكونات المحلية والعالمية" },
-    { title: "حرفية طهي عالية", desc: "وصفات خاصة يُعدها فريق طهاة تنفيذي محترف" },
-    { title: "أجواء فاخرة ودافئة", desc: "تصميم أنيق يوفر الخصوصية والراحة التامة" },
+    { title: "Fresh every day", desc: "Local and imported produce chosen each morning" },
+    { title: "Cooked with craft", desc: "House recipes from an executive kitchen team" },
+    { title: "Warm and private", desc: "A room designed for privacy and ease" },
   ],
   image: "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=1200&auto=format&fit=crop",
-  ctaText: "اعرف قصتنا الكاملة",
+  ctaText: "Read our story",
 };
 
 export const chefData = {
-  eyebrow: "فريق الطهاة",
-  sectionTitle: "وراء كل طبق قصة",
-  name: "الشيف كريم الشافعي",
-  title: "الشيف التنفيذي ورئيس الطهاة",
-  experience: "+15 عاماً من الخبرة العالمية",
+  eyebrow: "The kitchen",
+  sectionTitle: "Every plate has a story",
+  name: "Chef Kareem El-Shafei",
+  title: "Executive chef",
+  experience: "15 years in professional kitchens",
   philosophy:
-    "نؤمن بأن الطهي هو لغة عالمية تتجاوز الحدود. نمزج بين دقة التقنيات الفرنسية الحديثة وعمق النكهات الشرقية الأصيلة، مستخدمين فقط أنقى المكونات الموسمية لصياغة أطباق تترك انطباعاً لا يُنسى.",
+    "Cooking is a language that crosses borders. We pair modern French technique with the depth of Eastern flavour, using only seasonal produce, to make a plate people remember.",
   quote:
-    "الطهي بالنسبة لنا ليس مجرد إعداد طعام، بل هو فن صياغة الذكريات من خلال النكهات الاستثنائية والاهتمام بأدق التفاصيل.",
+    "For us cooking is not preparing food. It is making a memory out of flavour, and getting the small things right.",
   image: "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=1000&auto=format&fit=crop",
   signature: "Kareem El-Shafei",
 };
@@ -41,60 +41,60 @@ export const chefData = {
 export const faqs: FAQItem[] = [
   {
     id: "faq-1",
-    question: "هل يفضل حجز الطاولة مسبقاً؟",
+    question: "Should we book a table in advance?",
     answer:
-      "نعم، ننصح بشدة بالحجز المسبق لضمان توفر طاولتكم المفضلة وتجنب أوقات الانتظار، خصوصاً في العطلات ونهاية الأسبوع. يمكنك الحجز بسهولة عبر صفحة الحجز بموقعنا، أو التواصل المباشر عبر الواتساب والمكالمات الهاتفية.",
+      "Yes. Book ahead so your table is waiting, especially at weekends and on holidays. You can book from the reservations page, or by WhatsApp or phone.",
   },
   {
     id: "faq-2",
-    question: "ما هي مواعيد العمل الرسمية في المطعم؟",
-    answer: `نرحب بضيوفنا الكرام من السبت إلى الخميس (${restaurantConfig.openingHours.satToThu})، ويوم الجمعة (${restaurantConfig.openingHours.friday}).`,
+    question: "What are your opening hours?",
+    answer: `We welcome guests Saturday to Thursday (${restaurantConfig.openingHours.satToThu}) and on Friday (${restaurantConfig.openingHours.friday}).`,
   },
   {
     id: "faq-3",
-    question: "هل تتوفر خدمة صف السيارات (Valet Parking)؟",
+    question: "Is there valet parking?",
     answer:
-      "نعم، نوفر خدمة صف السيارات مجاناً لجميع ضيوف مطعم ميزون عند المدخل الرئيسي، لضمان وصولكم ومغادرتكم بكل أريحية وخصوصية.",
+      "Yes, valet parking is free for every guest at the main entrance.",
   },
   {
     id: "faq-4",
-    question: "هل المطعم مناسب للعائلات والأطفال؟",
+    question: "Is the restaurant suitable for families and children?",
     answer:
-      "بالتأكيد، يحرص ميزون على توفير أجواء دافئة ومريحة تناسب اللقاءات العائلية، مع توفير أجنحة خاصة للخصوصية وقائمة طعام متنوعة ترضي جميع الأذواق.",
+      "It is. Maison is built for family occasions, with private rooms and a menu that suits most tastes.",
   },
   {
     id: "faq-5",
-    question: "هل تتوفر خدمة التوصيل للمنازل (Delivery)؟",
+    question: "Do you deliver?",
     answer:
-      "نركز في ميزون على تقديم تجربة طعام كاملة ومتميزة داخل المطعم لضمان أعلى مستويات الجودة والتقديم، ولكن نوفر خدمة الاستلام المباشر (Takeaway) لمن يرغب في الاستمتاع بأطباقنا في المنزل.",
+      "We keep the full experience in the room, so there is no delivery. Takeaway is available if you would rather eat our food at home.",
   },
   {
     id: "faq-6",
-    question: "هل يوجد كود ملابس محدد (Dress Code)؟",
+    question: "Is there a dress code?",
     answer:
-      "نشجع ضيوفنا على الالتزام بالمظهر الأنيق أو العصري الراقي (Smart Casual / Elegant Attire) ليتماشى مع الأجواء الفاخرة والخاصة لمطعم ميزون.",
+      "Smart casual or elegant, in keeping with the room.",
   },
 ];
 
 export const restaurantAboutData = {
   history:
-    "تأسس مطعم ميزون ليكون وجهة فاخرة لعشاق الطهي الرفيع. نجمع بين أرق أصالة الطهي الشرقي وأرقى الفنون الفرنسية الحديثة لتوفير تجربة استثنائية تأسر الحواس.",
+    "Maison was founded as a fine-dining room for people who care about cooking. It pairs the depth of Eastern cooking with modern French technique.",
   chefQuote: chefData.quote,
   chefName: chefData.name,
   chefTitle: chefData.title,
   stats: trustStats,
   features: [
     {
-      title: "مكونات طازجة يومياً",
-      description: "ننتقي أفضل المكونات المحلية والمستوردة عالية الجودة لضمان الطعم الفريد.",
+      title: "Fresh produce daily",
+      description: "Local and imported produce chosen for quality.",
     },
     {
-      title: "أجواء فاخرة وخصوصية",
-      description: "تصميم داخلي راقٍ يوفر الدفء والخصوصية التامة للقاءات العائلية والأعمال.",
+      title: "A quiet, private room",
+      description: "An interior built for family tables and business tables alike.",
     },
     {
-      title: "خدمة ضيافة رفيعة المستوى",
-      description: "فريق احترافي مكرس لتقديم أفضل خدمة تليق بضيوف ميزون الكرام.",
+      title: "Service that knows when to step back",
+      description: "A team that is there when you need it and not when you do not.",
     },
   ],
 };
@@ -102,44 +102,44 @@ export const restaurantAboutData = {
 export const testimonials: Testimonial[] = [
   {
     id: "test-1",
-    name: "د. أحمد سامي",
+    name: "Dr Ahmed Samy",
     rating: 5,
     comment:
-      "من أروع التجارب التي حظيت بها. ستيك الواجيو بالكمأة السوداء كان طرياً جداً والخدمة كانت قمة في الدفء والاحترافية.",
+      "One of the best evenings I have had. The wagyu with black truffle was very tender, and the service was warm and exact.",
   },
   {
     id: "test-2",
-    name: "سارة المهندس",
+    name: "Sara El-Mohandes",
     rating: 5,
     comment:
-      "الأجواء الساحرة والديكور الراقي جعلت من احتفالنا بذكرى زواجنا ليلة استثنائية. الديكورات الموسيقية والاهتمام بالتفاصيل أكثر من رائع.",
+      "The room and the lighting made our anniversary. The music and the attention to detail were more than I expected.",
   },
   {
     id: "test-3",
-    name: "م. طارق العبد",
+    name: "Tarek El-Abd",
     rating: 4.8,
     comment:
-      "الموقع ممتاز، والشوربة الملكية مع ريش الضأن كانت رائعة للغاية. تجربة طعام فاخرة تستحق الزيارة والتكرار.",
+      "The location is excellent, and the royal mezze with the lamb chops was superb. Worth coming back for.",
   },
   {
     id: "test-4",
-    name: "د. نادية الفايز",
+    name: "Dr Nadia El-Fayez",
     rating: 5,
     comment:
-      "المقبلات الشرقية المبتكرة وسوفليه الشوكولاتة الساخن كانا ختاماً مسكاً لعشائنا العائلي. الخصوصية والراحة كانت متكاملة.",
+      "The mezze and the hot chocolate soufflé were a fine end to a family dinner. Private and comfortable throughout.",
   },
   {
     id: "test-5",
-    name: "عمر الفاروق",
+    name: "Omar El-Farouk",
     rating: 4.7,
     comment:
-      "استقبال حار وطاقم ضيافة متميز. تورتيليني البارميزان وطبق السالمون النرويجي كانا متقنين بمهارة عالية جداً.",
+      "A warm welcome and a team that knows the menu. The parmesan tortellini and the salmon were both exact.",
   },
   {
     id: "test-6",
-    name: "منى الإدريسي",
+    name: "Mona El-Idrissi",
     rating: 5,
     comment:
-      "اهتمام الشيف ورعايته لأدق التفاصيل ظهر جلياً في النكهات الفريدة. مكان راقٍ ومثالي للقاءات الأعمال والعائلات.",
+      "You can see the chef's care in the flavours. A good room for business dinners and for family.",
   },
 ];

@@ -5,7 +5,7 @@ import { createWhatsAppUrl } from "@/lib/whatsapp";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
-  const whatsappUrl = createWhatsAppUrl("مرحباً، أريد التواصل مع مطعم ميزون");
+  const whatsappUrl = createWhatsAppUrl("Hello, I would like to speak to Maison");
 
   return (
     <footer className="bg-surface border-t border-border/80 text-foreground relative z-10">
@@ -36,7 +36,7 @@ export function Footer() {
           {/* Column 2: Quick Links */}
           <div className="space-y-4">
             <h3 className="text-sm font-bold text-foreground tracking-wider uppercase border-b border-border/40 pb-2 inline-block">
-              روابط سريعة
+              Quick links
             </h3>
             <ul className="space-y-2 text-xs sm:text-sm">
               {NAV_LINKS.map((link) => (
@@ -55,12 +55,12 @@ export function Footer() {
           {/* Column 3: Contact & Opening Hours */}
           <div className="space-y-4">
             <h3 className="text-sm font-bold text-foreground tracking-wider uppercase border-b border-border/40 pb-2 inline-block">
-              التواصل والمواعيد
+              Contact and hours
             </h3>
             
             <div className="space-y-2.5 text-xs sm:text-sm text-muted">
               <p>
-                <strong className="text-foreground font-semibold">الهاتف: </strong>
+                <strong className="text-foreground font-semibold">Phone: </strong>
                 <a
                   href={`tel:${restaurantConfig.phone}`}
                   className="hover:text-primary transition-colors dir-ltr inline-block"
@@ -70,25 +70,25 @@ export function Footer() {
               </p>
 
               <p>
-                <strong className="text-foreground font-semibold">واتساب: </strong>
+                <strong className="text-foreground font-semibold">WhatsApp: </strong>
                 <a
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-primary transition-colors"
                 >
-                  محادثة مباشرة
+                  Message us
                 </a>
               </p>
 
               <p>
-                <strong className="text-foreground font-semibold">العنوان: </strong>
+                <strong className="text-foreground font-semibold">Address: </strong>
                 <span>{restaurantConfig.address}</span>
               </p>
 
               <div className="pt-2 border-t border-border/30 text-xs">
-                <p><strong className="text-foreground">السبت - الخميس:</strong> {restaurantConfig.openingHours.satToThu}</p>
-                <p><strong className="text-foreground">الجمعة:</strong> {restaurantConfig.openingHours.friday}</p>
+                <p><strong className="text-foreground">Saturday - Thursday:</strong> {restaurantConfig.openingHours.satToThu}</p>
+                <p><strong className="text-foreground">Friday:</strong> {restaurantConfig.openingHours.friday}</p>
               </div>
             </div>
           </div>
@@ -96,26 +96,26 @@ export function Footer() {
           {/* Column 4: Menu CTA & Social Media */}
           <div className="space-y-4">
             <h3 className="text-sm font-bold text-foreground tracking-wider uppercase border-b border-border/40 pb-2 inline-block">
-              تتابعنا والقائمة
+              The menu and social
             </h3>
             
             <p className="text-xs text-muted leading-relaxed">
-              استكشف قائمة طعامنا الكاملة أو تابع منصاتنا الاجتماعية للاطلاع على الأطباق الجديدة.
+              The full menu, or our accounts for what is new.
             </p>
 
             <Link
               href="/menu"
               className="inline-flex items-center justify-center w-full px-4 py-2.5 rounded-lg bg-primary text-background font-bold text-xs hover:bg-primary/95 transition-all shadow-md shadow-primary/10 text-center"
             >
-              استكشف القائمة الكاملة
+              See the full menu
             </Link>
 
-            <div className="pt-2 flex items-center space-x-3 space-x-reverse">
+            <div className="pt-2 flex items-center space-x-3">
               <a
                 href={restaurantConfig.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="تابع مطعم ميزون على انستجرام"
+                aria-label="Maison on Instagram"
                 className="px-3 py-1.5 rounded-md bg-background border border-border text-xs text-muted hover:text-primary hover:border-primary/50 transition-colors"
               >
                 Instagram
@@ -124,7 +124,7 @@ export function Footer() {
                 href={restaurantConfig.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="تابع مطعم ميزون على فيسبوك"
+                aria-label="Maison on Facebook"
                 className="px-3 py-1.5 rounded-md bg-background border border-border text-xs text-muted hover:text-primary hover:border-primary/50 transition-colors"
               >
                 Facebook
@@ -138,7 +138,7 @@ export function Footer() {
       {/* Bottom Copyright Bar */}
       <div className="border-t border-border/50 py-6 bg-background/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-muted">
-          <p>© {currentYear} {restaurantConfig.name}. جميع الحقوق محفوظة.</p>
+          <p>© {currentYear} {restaurantConfig.name}. All rights reserved.</p>
         </div>
       </div>
 

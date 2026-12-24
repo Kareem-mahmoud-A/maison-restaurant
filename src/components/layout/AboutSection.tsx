@@ -12,7 +12,7 @@ export function AboutSection() {
           <div className="relative h-[360px] sm:h-[450px] lg:h-[520px] w-full rounded-3xl overflow-hidden border border-border/80 shadow-2xl shadow-black/50 group">
             <Image
               src={aboutStory.image}
-              alt="أجواء مطعم ميزون الفاخرة"
+              alt="The room at Maison"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
@@ -21,10 +21,10 @@ export function AboutSection() {
             <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-80" />
 
             {/* Decorative Gold Founding Badge */}
-            <div className="absolute bottom-6 right-6 px-5 py-3 rounded-2xl bg-surface/90 backdrop-blur-md border border-primary/40 shadow-xl flex items-center space-x-3 space-x-reverse">
+            <div className="absolute bottom-6 right-6 px-5 py-3 rounded-2xl bg-surface/90 backdrop-blur-md border border-primary/40 shadow-xl flex items-center space-x-3">
               <span className="w-3 h-3 rounded-full bg-primary animate-pulse" />
               <div>
-                <span className="block text-xs text-muted font-medium">تأسس عام</span>
+                <span className="block text-xs text-muted font-medium">Founded</span>
                 <span className="text-lg font-black text-primary">2016</span>
               </div>
             </div>
@@ -53,7 +53,7 @@ export function AboutSection() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 border-t border-border/40">
               {aboutStory.highlights.map((highlight, idx) => (
                 <div key={idx} className="flex flex-col space-y-1">
-                  <div className="flex items-center space-x-2 space-x-reverse text-primary font-bold text-sm">
+                  <div className="flex items-center space-x-2 text-primary font-bold text-sm">
                     <span className="w-1.5 h-1.5 rounded-full bg-primary" />
                     <span>{highlight.title}</span>
                   </div>

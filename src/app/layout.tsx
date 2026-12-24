@@ -17,18 +17,18 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://maison-restaurant.v
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${restaurantConfig.name} | تجربة طعام فاخرة`,
+    default: `${restaurantConfig.name} | Fine dining in Cairo`,
     template: `%s | ${restaurantConfig.name.split("|")[0].trim()}`,
   },
   description: restaurantConfig.tagline,
   keywords: [
-    "مطعم فاخر",
-    "مطعم ميزون",
+    "fine dining Cairo",
+    "Maison restaurant",
     "Maison Restaurant",
-    "مطاعم الزمالك",
-    "واغيو ستيك",
-    "مطاعم القاهرة الفاخرة",
-    "حجز مطعم",
+    "restaurants in Zamalek",
+    "wagyu steak",
+    "fine dining Cairo",
+    "book a table Cairo",
     "Fine Dining Cairo",
   ],
   authors: [{ name: restaurantConfig.name }],
@@ -46,9 +46,9 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    locale: "ar_EG",
+    locale: "en_EG",
     url: siteUrl,
-    title: `${restaurantConfig.name} | تجربة طعام فاخرة`,
+    title: `${restaurantConfig.name} | Fine dining in Cairo`,
     description: restaurantConfig.tagline,
     siteName: restaurantConfig.name,
     images: [
@@ -56,13 +56,13 @@ export const metadata: Metadata = {
         url: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop",
         width: 1200,
         height: 630,
-        alt: "مطعم ميزون - أجواء الفخامة والضيافة الرفيعة",
+        alt: "Maison, Zamalek, Cairo",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${restaurantConfig.name} | تجربة طعام فاخرة`,
+    title: `${restaurantConfig.name} | Fine dining in Cairo`,
     description: restaurantConfig.tagline,
     images: [
       "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1200&auto=format&fit=crop",
@@ -82,7 +82,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ar" dir="rtl" className={cairo.variable}>
+    <html lang="en" className={cairo.variable}>
       <body className="bg-background text-foreground font-sans antialiased min-h-screen flex flex-col">
         <Navbar />
         <main className="flex-1">{children}</main>

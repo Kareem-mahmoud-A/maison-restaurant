@@ -51,7 +51,7 @@ export function MenuCard({ item }: MenuCardProps) {
 
         {/* Price & Footer */}
         <div className="pt-3 border-t border-border/50 flex items-center justify-between">
-          <span className="text-xs text-muted font-medium">السعر</span>
+          <span className="text-xs text-muted font-medium">Price</span>
           <span className="text-lg font-extrabold text-primary">
             {formatPrice(item.price)}
           </span>

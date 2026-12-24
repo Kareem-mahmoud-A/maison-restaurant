@@ -53,7 +53,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center space-x-1 lg:space-x-2 space-x-reverse">
+          <nav className="hidden md:flex items-center space-x-1 lg:space-x-2">
             {NAV_LINKS.map((link) => {
               const isActive =
                 link.href === "/"
@@ -81,20 +81,20 @@ export function Navbar() {
           </nav>
 
           {/* Action Button & Mobile Toggle */}
-          <div className="flex items-center space-x-3 space-x-reverse">
+          <div className="flex items-center space-x-3">
             {/* CTA Button */}
             <Link
               href="/reservation"
               className="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-lg text-sm font-bold bg-primary text-background hover:bg-primary/90 hover:shadow-lg hover:shadow-primary/25 transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary active:scale-[0.98]"
             >
-              احجز الآن
+              Book a table
             </Link>
 
             {/* Mobile Hamburger Toggle Button */}
             <button
               onClick={() => setIsMobileOpen(true)}
               aria-expanded={isMobileOpen}
-              aria-label="فتح القائمة الرئيسية"
+              aria-label="Open the main menu"
               className="md:hidden p-2.5 rounded-lg text-foreground hover:bg-surface border border-border/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
             >
               <svg

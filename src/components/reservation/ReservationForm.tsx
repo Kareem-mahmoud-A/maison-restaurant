@@ -49,39 +49,39 @@ export function ReservationForm() {
   const validateField = (name: keyof FormData, value: string | number): string | undefined => {
     if (name === "name") {
       const strVal = String(value).trim();
-      if (!strVal) return "يرجى إدخال الاسم بالكامل.";
-      if (strVal.length < 2) return "يجب أن يتكون الاسم من حرفين على الأقل.";
+      if (!strVal) return "Please enter your full name.";
+      if (strVal.length < 2) return "A name needs at least two letters.";
     }
 
     if (name === "phone") {
       const cleanPhone = String(value).replace(/[\s\-\(\)]/g, "");
-      if (!cleanPhone) return "يرجى إدخال رقم الهاتف.";
+      if (!cleanPhone) return "Please enter a phone number.";
       // Flexible Egyptian phone number pattern (010, 011, 012, 015 with/without +20)
       const phoneRegex = /^(\+?20|0)?1[0125]\d{8}$/;
       if (!phoneRegex.test(cleanPhone)) {
-        return "يرجى إدخال رقم هاتف محمول صحيح (مثال: 01012345678).";
+        return "Please enter a valid mobile number (for example 01012345678).";
       }
     }
 
     if (name === "guests") {
       const numVal = Number(value);
       if (!numVal || isNaN(numVal) || numVal < 1) {
-        return "يرجى تحديد عدد أشخاص لا يقل عن 1.";
+        return "The party needs at least one guest.";
       }
       if (numVal > 20) {
-        return "للحجوزات التي تتجاوز 20 شخصاً، يرجى التواصل معنا عبر الواتساب مباشرة.";
+        return "For more than 20 guests, please message us on WhatsApp.";
       }
     }
 
     if (name === "date") {
-      if (!value) return "يرجى تحديد تاريخ الحجز.";
+      if (!value) return "Please choose a date.";
       if (String(value) < todayDateStr) {
-        return "لا يمكن اختيار تاريخ في الماضي.";
+        return "The date cannot be in the past.";
       }
     }
 
     if (name === "time") {
-      if (!value) return "يرجى تحديد وقت الحجز.";
+      if (!value) return "Please choose a time.";
     }
 
     return undefined;
@@ -143,11 +143,11 @@ export function ReservationForm() {
 
   // Generate dynamic WhatsApp message from form data
   const buildWhatsAppMessage = () => {
-    let msg = "مرحباً، أريد حجز طاولة في مطعم ميزون";
-    if (formData.name) msg += ` باسم [${formData.name}]`;
-    if (formData.guests) msg += ` لـ [${formData.guests}] أشخاص`;
-    if (formData.date) msg += ` بتاريخ [${formData.date}]`;
-    if (formData.time) msg += ` الساعة [${formData.time}]`;
+    let msg = "Hello, I would like to book a table at Maison";
+    if (formData.name) msg += ` under the name [${formData.name}]`;
+    if (formData.guests) msg += ` for [${formData.guests}] guests`;
+    if (formData.date) msg += ` on [${formData.date}]`;
+    if (formData.time) msg += ` at [${formData.time}]`;
     return msg;
   };
 
@@ -176,27 +176,27 @@ export function ReservationForm() {
             {/* Exact Required Success Message */}
             <div className="space-y-2">
               <h2 className="text-2xl font-extrabold text-foreground">
-                تم استلام طلب الحجز وسنتواصل معك لتأكيد الموعد.
+                Request received. We will confirm the table with you.
               </h2>
               <p className="text-sm text-muted">
-                شكراً لاختياركم ميزون. قام فريق الضيافة لدينا باستلام بياناتكم وسيتم التواصل هاتفياً أو عبر الواتساب لتأكيد الحجز نهائياً.
+                Thank you. The desk has your details and will call or message you to confirm.
               </p>
             </div>
 
             {/* Submitted Summary Details Box */}
             <div className="bg-background/60 border border-border/60 rounded-2xl p-5 text-right space-y-3 text-sm">
               <span className="text-xs font-bold text-primary uppercase tracking-wider block border-b border-border/40 pb-2">
-                ملخص بيانات طلب الحجز
+                Your request
               </span>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-muted">
-                <p><strong className="text-foreground">الاسم:</strong> {submitSummary.name}</p>
-                <p><strong className="text-foreground">الهاتف:</strong> {submitSummary.phone}</p>
-                <p><strong className="text-foreground">عدد الأشخاص:</strong> {submitSummary.guests} أشخاص</p>
-                <p><strong className="text-foreground">التاريخ والوقت:</strong> {submitSummary.date} الساعة {submitSummary.time}</p>
+                <p><strong className="text-foreground">Name:</strong> {submitSummary.name}</p>
+                <p><strong className="text-foreground">Phone:</strong> {submitSummary.phone}</p>
+                <p><strong className="text-foreground">Guests:</strong> {submitSummary.guests} guests</p>
+                <p><strong className="text-foreground">Date and time:</strong> {submitSummary.date} at {submitSummary.time}</p>
               </div>
               {submitSummary.notes && (
                 <p className="text-xs text-muted/80 pt-2 border-t border-border/30">
-                  <strong className="text-foreground">الملاحظات:</strong> {submitSummary.notes}
+                  <strong className="text-foreground">Notes:</strong> {submitSummary.notes}
                 </p>
               )}
             </div>
@@ -219,7 +219,7 @@ export function ReservationForm() {
                 }}
                 className="px-6 py-2.5 rounded-xl text-sm font-bold bg-surface border border-border hover:border-primary/50 text-foreground transition-all"
               >
-                إرسال طلب حجز جديد
+                Send another request
               </button>
             </div>
           </div>
@@ -233,7 +233,7 @@ export function ReservationForm() {
               {/* Name Field */}
               <div className="space-y-2">
                 <label htmlFor={nameId} className="block text-sm font-bold text-foreground">
-                  الاسم بالكامل <span className="text-primary">*</span>
+                  Full name <span className="text-primary">*</span>
                 </label>
                 <input
                   id={nameId}
@@ -246,13 +246,13 @@ export function ReservationForm() {
                   value={formData.name}
                   onChange={handleChange}
                   onBlur={handleBlur}
-                  placeholder="مثال: أحمد منصور"
+                  placeholder="Ahmed Mansour"
                   className={`w-full px-4 py-3 rounded-xl bg-background border text-foreground placeholder:text-muted text-sm transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
                     errors.name ? "border-rose-500/80 bg-rose-500/5" : "border-border/80 hover:border-border"
                   }`}
                 />
                 {errors.name && (
-                  <p id={`err-${nameId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 space-x-reverse mt-1">
+                  <p id={`err-${nameId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 mt-1">
                     <span>⚠️</span>
                     <span>{errors.name}</span>
                   </p>
@@ -262,7 +262,7 @@ export function ReservationForm() {
               {/* Phone Field */}
               <div className="space-y-2">
                 <label htmlFor={phoneId} className="block text-sm font-bold text-foreground">
-                  رقم الهاتف <span className="text-primary">*</span>
+                  Phone <span className="text-primary">*</span>
                 </label>
                 <input
                   id={phoneId}
@@ -281,7 +281,7 @@ export function ReservationForm() {
                   }`}
                 />
                 {errors.phone && (
-                  <p id={`err-${phoneId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 space-x-reverse mt-1">
+                  <p id={`err-${phoneId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 mt-1">
                     <span>⚠️</span>
                     <span>{errors.phone}</span>
                   </p>
@@ -296,7 +296,7 @@ export function ReservationForm() {
               {/* Guests Count Field */}
               <div className="space-y-2">
                 <label htmlFor={guestsId} className="block text-sm font-bold text-foreground">
-                  عدد الأشخاص <span className="text-primary">*</span>
+                  Guests <span className="text-primary">*</span>
                 </label>
                 <input
                   id={guestsId}
@@ -316,7 +316,7 @@ export function ReservationForm() {
                   }`}
                 />
                 {errors.guests && (
-                  <p id={`err-${guestsId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 space-x-reverse mt-1">
+                  <p id={`err-${guestsId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 mt-1">
                     <span>⚠️</span>
                     <span>{errors.guests}</span>
                   </p>
@@ -326,7 +326,7 @@ export function ReservationForm() {
               {/* Date Field */}
               <div className="space-y-2">
                 <label htmlFor={dateId} className="block text-sm font-bold text-foreground">
-                  التاريخ <span className="text-primary">*</span>
+                  Date <span className="text-primary">*</span>
                 </label>
                 <input
                   id={dateId}
@@ -345,7 +345,7 @@ export function ReservationForm() {
                   }`}
                 />
                 {errors.date && (
-                  <p id={`err-${dateId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 space-x-reverse mt-1">
+                  <p id={`err-${dateId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 mt-1">
                     <span>⚠️</span>
                     <span>{errors.date}</span>
                   </p>
@@ -355,7 +355,7 @@ export function ReservationForm() {
               {/* Time Field */}
               <div className="space-y-2">
                 <label htmlFor={timeId} className="block text-sm font-bold text-foreground">
-                  الوقت <span className="text-primary">*</span>
+                  Time <span className="text-primary">*</span>
                 </label>
                 <input
                   id={timeId}
@@ -373,7 +373,7 @@ export function ReservationForm() {
                   }`}
                 />
                 {errors.time && (
-                  <p id={`err-${timeId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 space-x-reverse mt-1">
+                  <p id={`err-${timeId}`} className="text-xs font-semibold text-rose-500 flex items-center space-x-1 mt-1">
                     <span>⚠️</span>
                     <span>{errors.time}</span>
                   </p>
@@ -385,7 +385,7 @@ export function ReservationForm() {
             {/* Row 3: Notes Field */}
             <div className="space-y-2">
               <label htmlFor={notesId} className="block text-sm font-bold text-foreground">
-                ملاحظات خاصة <span className="text-xs font-normal text-muted">(اختياري)</span>
+                Notes <span className="text-xs font-normal text-muted">(optional)</span>
               </label>
               <textarea
                 id={notesId}
@@ -393,7 +393,7 @@ export function ReservationForm() {
                 rows={3}
                 value={formData.notes}
                 onChange={handleChange}
-                placeholder="أذكر أي تفاصيل إضافية كالمناسبات الخاصة أو التفضيلات الغذائية..."
+                placeholder="Anything we should know: an occasion, an allergy, a table by the window..."
                 className="w-full px-4 py-3 rounded-xl bg-background border border-border/80 hover:border-border text-foreground placeholder:text-muted text-sm transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary resize-none"
               />
             </div>
@@ -403,15 +403,15 @@ export function ReservationForm() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full py-4 px-8 rounded-xl text-base font-bold bg-primary text-background hover:bg-primary/95 hover:shadow-xl hover:shadow-primary/25 transition-all duration-300 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2 space-x-reverse"
+                className="w-full py-4 px-8 rounded-xl text-base font-bold bg-primary text-background hover:bg-primary/95 hover:shadow-xl hover:shadow-primary/25 transition-all duration-300 active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center space-x-2"
               >
                 {isSubmitting ? (
                   <>
                     <span className="w-5 h-5 border-2 border-background border-t-transparent rounded-full animate-spin" />
-                    <span>جارٍ إرسال الطلب...</span>
+                    <span>Sending...</span>
                   </>
                 ) : (
-                  <span>إرسال طلب الحجز</span>
+                  <span>Send the request</span>
                 )}
               </button>
             </div>
@@ -424,13 +424,13 @@ export function ReservationForm() {
       {/* Alternative WhatsApp Direct Option */}
       <div className="bg-surface/50 border border-border/60 rounded-2xl p-6 text-center space-y-3">
         <span className="text-xs font-bold text-primary uppercase tracking-wider block">
-          أو احجز مباشرة وبسهولة
+          Or book directly
         </span>
         <h3 className="text-lg font-bold text-foreground">
-          فضل التواصل المباشر؟ احجز طاولتك عبر الواتساب
+          Rather message us? Book on WhatsApp
         </h3>
         <p className="text-xs text-muted max-w-lg mx-auto">
-          يمكنك إرسال طلب الحجز مباشرة لفريق الاستقبال بالواتساب مع البيانات المكتوبة أعلاه.
+          Send the same details to the desk on WhatsApp and we will answer there.
         </p>
         <div className="pt-2">
           <a
@@ -439,7 +439,7 @@ export function ReservationForm() {
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center px-6 py-3 rounded-xl text-sm font-bold bg-surface hover:bg-surface/80 text-foreground border border-border/80 hover:border-primary/50 transition-all shadow-md active:scale-[0.98]"
           >
-            احجز الآن عبر الواتساب
+            Book on WhatsApp
           </a>
         </div>
       </div>

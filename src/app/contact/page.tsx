@@ -2,23 +2,23 @@ import type { Metadata } from "next";
 import { ContactInfo, GoogleMap } from "@/components/contact";
 
 export const metadata: Metadata = {
-  title: "تواصل معنا وخريطة الموقع",
+  title: "Contact and directions",
   description:
-    "تواصل مع مطعم ميزون عبر الهاتف، الواتساب، أو زيارة موقعنا بالزمالك القاهرة. خريطة تفاعلية ومواعيد العمل الرسمية.",
+    "Call, message or find us: Maison on the Nile Corniche in Zamalek, Cairo, with opening hours and a map.",
   alternates: {
     canonical: "/contact",
   },
   openGraph: {
-    title: "تواصل معنا والموقع | مطعم ميزون",
+    title: "Contact | Maison",
     description:
-      "معلومات التواصل المباشرة وخريطة موقع مطعم ميزون الفاخر في كورنيش النيل، الزمالك، القاهرة.",
+      "Phone, WhatsApp, address and map for Maison, Nile Corniche, Zamalek, Cairo.",
     url: "/contact",
     images: [
       {
         url: "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=1200&auto=format&fit=crop",
         width: 1200,
         height: 630,
-        alt: "موقع وقنوات تواصل مطعم ميزون",
+        alt: "Maison address and contact details",
       },
     ],
   },
@@ -32,13 +32,13 @@ export default function ContactPage() {
       <div className="bg-surface/50 border-b border-border/40 py-12 sm:py-16 mb-10 text-center">
         <div className="max-w-4xl mx-auto px-4 space-y-3">
           <span className="text-xs sm:text-sm font-semibold text-primary tracking-widest uppercase">
-            قنوات التواصل والموقع
+            Contact and directions
           </span>
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-foreground tracking-tight">
-            تواصل معنا وزرنا
+            Come and see us
           </h1>
           <p className="text-sm sm:text-base text-muted max-w-2xl mx-auto leading-relaxed">
-            يسعدنا دائماً الإجابة على استفساراتكم وتنسيق زيارتكم القادمة لمطعم ميزون في كورنيش النيل، الزمالك.
+            We answer the phone through service. For a table tonight, WhatsApp is faster than email.
           </p>
         </div>
       </div>

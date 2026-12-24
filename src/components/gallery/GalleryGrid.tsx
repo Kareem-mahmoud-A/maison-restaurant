@@ -15,12 +15,12 @@ interface GalleryGridProps {
 }
 
 const CATEGORY_FILTERS = [
-  { id: "all", label: "الكل" },
-  { id: "food", label: "الأطباق" },
-  { id: "interior", label: "الأجواء الداخلية" },
-  { id: "chef", label: "الشيف" },
-  { id: "customers", label: "الضيوف" },
-  { id: "exterior", label: "الواجهة الخارجية" },
+  { id: "all", label: "All" },
+  { id: "food", label: "Dishes" },
+  { id: "interior", label: "Interiors" },
+  { id: "chef", label: "The kitchen" },
+  { id: "customers", label: "Guests" },
+  { id: "exterior", label: "Exterior" },
 ] as const;
 
 export function GalleryGrid({ images }: GalleryGridProps) {
@@ -59,7 +59,7 @@ export function GalleryGrid({ images }: GalleryGridProps) {
       
       {/* Category Filter Tabs */}
       <div className="flex items-center justify-center overflow-x-auto pb-2 scrollbar-none">
-        <div className="inline-flex items-center p-1.5 rounded-2xl bg-surface/90 border border-border/80 shadow-inner space-x-1.5 space-x-reverse min-w-max">
+        <div className="inline-flex items-center p-1.5 rounded-2xl bg-surface/90 border border-border/80 shadow-inner space-x-1.5 min-w-max">
           {CATEGORY_FILTERS.map((cat) => {
             const isActive = activeCategory === cat.id;
 
@@ -85,12 +85,12 @@ export function GalleryGrid({ images }: GalleryGridProps) {
       {/* Counter Info */}
       <div className="flex items-center justify-between px-2 text-xs sm:text-sm text-muted border-b border-border/40 pb-4">
         <span>
-          عرض <strong className="text-primary font-bold">{filteredImages.length}</strong> صورة
+          Showing <strong className="text-primary font-bold">{filteredImages.length}</strong> photographs
         </span>
         <span className="hidden sm:inline">
           {activeCategory === "all"
-            ? "جميع المعروضات"
-            : `فئة: ${
+            ? "Everything"
+            : `Category: ${
                 CATEGORY_FILTERS.find((c) => c.id === activeCategory)?.label
               }`}
         </span>
@@ -110,7 +110,7 @@ export function GalleryGrid({ images }: GalleryGridProps) {
               }}
               type="button"
               onClick={() => handleOpenLightbox(idx)}
-              aria-label={`فتح صورة: ${image.alt}`}
+              aria-label={`Open photograph: ${image.alt}`}
               className={`relative overflow-hidden rounded-2xl border border-border/60 shadow-lg group bg-surface text-right focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${
                 isFeatured
                   ? "sm:col-span-2 sm:row-span-2 min-h-[300px] sm:min-h-[510px]"
