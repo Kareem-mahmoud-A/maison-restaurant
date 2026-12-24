@@ -19,7 +19,7 @@ export function GalleryPreview() {
             A look at the room
           </h2>
           <p className="text-sm sm:text-base text-muted font-normal leading-relaxed">
-            The dining rooms, the terrace and the plates, photographed on a normal evening.
+            The dining rooms, the terrace and the plates, in the order a service happens.
           </p>
         </div>
 

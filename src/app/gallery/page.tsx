@@ -36,10 +36,10 @@ export default function GalleryPage() {
             The Maison gallery
           </span>
           <h1 className="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-foreground tracking-tight">
-            The plates, and the room they arrive in
+            The plates, the room, the light
           </h1>
           <p className="text-sm sm:text-base text-muted max-w-2xl mx-auto leading-relaxed">
-            The dishes, the dining rooms, the kitchen at work and the terrace at night. Every photograph here is of this room.
+            The dishes, the dining rooms, the kitchen at work and the terrace at night, in the order a service happens.
           </p>
         </div>
       </div>

@@ -20,7 +20,7 @@ export const aboutStory = {
     { title: "Cooked with craft", desc: "House recipes from an executive kitchen team" },
     { title: "Warm and private", desc: "A room designed for privacy and ease" },
   ],
-  image: "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=80&w=1200&auto=format&fit=crop",
+  image: "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?q=60&w=1000&auto=format&fit=crop",
   ctaText: "Read our story",
 };
 
@@ -34,7 +34,7 @@ export const chefData = {
     "Cooking is a language that crosses borders. We pair modern French technique with the depth of Eastern flavour, using only seasonal produce, to make a plate people remember.",
   quote:
     "For us cooking is not preparing food. It is making a memory out of flavour, and getting the small things right.",
-  image: "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=1000&auto=format&fit=crop",
+  image: "https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=60&w=800&auto=format&fit=crop",
   signature: "Kareem El-Shafei",
 };
 

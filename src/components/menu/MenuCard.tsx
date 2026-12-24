@@ -39,7 +39,7 @@ export function MenuCard({ item }: MenuCardProps) {
           </span>
 
           {/* Dish Name */}
-          <h3 className="text-lg sm:text-xl font-bold text-foreground group-hover:text-primary transition-colors line-clamp-1">
+          <h3 className="text-lg sm:text-xl font-bold text-foreground group-hover:text-primary transition-colors leading-snug">
             {item.name}
           </h3>
 

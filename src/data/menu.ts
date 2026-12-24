@@ -8,7 +8,7 @@ export const menuItems: MenuItem[] = [
     description: "A selection of fine Eastern mezze: truffle hummus, smoked aubergine mutabbal, pine-nut kibbeh and pomegranate tabbouleh.",
     price: 390,
     category: "Starters",
-    image: "https://images.unsplash.com/photo-1541544741938-0af808871cc0?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1541544741938-0af808871cc0?q=60&w=640&auto=format&fit=crop",
     featured: true,
     badge: "Most ordered",
   },
@@ -18,7 +18,7 @@ export const menuItems: MenuItem[] = [
     description: "A rich soup of lobster, jumbo prawns and calamari in a light cream scented with saffron and sea herbs.",
     price: 480,
     category: "Starters",
-    image: "https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1547592166-23ac45744acd?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-102",
@@ -26,7 +26,7 @@ export const menuItems: MenuItem[] = [
     description: "Crisp Eastern kibbeh shells filled with minced local lamb, toasted pine nuts and pomegranate.",
     price: 280,
     category: "Starters",
-    image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1565557623262-b51c2513a641?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-103",
@@ -34,7 +34,7 @@ export const menuItems: MenuItem[] = [
     description: "Silky hummus with cold-pressed olive oil, shaved black truffle, pistachio and toasted pine nuts.",
     price: 240,
     category: "Starters",
-    image: "https://images.unsplash.com/photo-1577968897966-3d4325b36b61?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1577968897966-3d4325b36b61?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-104",
@@ -42,7 +42,7 @@ export const menuItems: MenuItem[] = [
     description: "Golden crisp prawns in a hot dynamite sauce with white sesame and our own spice mix.",
     price: 420,
     category: "Starters",
-    image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?q=60&w=640&auto=format&fit=crop",
   },
 
   // 2. Salads
@@ -52,7 +52,7 @@ export const menuItems: MenuItem[] = [
     description: "Fresh Italian burrata with wild rocket, fresh figs and aged pomegranate molasses.",
     price: 380,
     category: "Salads",
-    image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?q=60&w=640&auto=format&fit=crop",
     badge: "Chef's pick",
   },
   {
@@ -61,7 +61,7 @@ export const menuItems: MenuItem[] = [
     description: "Organic quinoa tossed with fresh avocado, pomegranate seeds and microgreens in a lemon dressing.",
     price: 320,
     category: "Salads",
-    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-203",
@@ -69,7 +69,7 @@ export const menuItems: MenuItem[] = [
     description: "Crisp romaine with charcoal-grilled chicken, croutons and parmesan shavings.",
     price: 340,
     category: "Salads",
-    image: "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1550304943-4f24f54ddde9?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-204",
@@ -77,7 +77,7 @@ export const menuItems: MenuItem[] = [
     description: "Seasonal vegetables with golden toasted bread, pure olive oil and pomegranate molasses.",
     price: 260,
     category: "Salads",
-    image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-205",
@@ -85,7 +85,7 @@ export const menuItems: MenuItem[] = [
     description: "Slices of Norwegian smoked salmon with fresh fennel, capers and sour cream in an herb dressing.",
     price: 450,
     category: "Salads",
-    image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=60&w=640&auto=format&fit=crop",
   },
 
   // 3. Mains
@@ -95,7 +95,7 @@ export const menuItems: MenuItem[] = [
     description: "Pure Japanese A5 wagyu with black truffle sauce and butter-mashed potatoes.",
     price: 1850,
     category: "Mains",
-    image: "https://images.unsplash.com/photo-1558030006-450675393462?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1558030006-450675393462?q=60&w=640&auto=format&fit=crop",
     featured: true,
     badge: "Chef's signature",
   },
@@ -105,7 +105,7 @@ export const menuItems: MenuItem[] = [
     description: "Fresh pasta filled with ricotta and black truffle, finished in golden butter and 24-month parmesan.",
     price: 540,
     category: "Mains",
-    image: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1551183053-bf91a1d81141?q=60&w=640&auto=format&fit=crop",
     featured: true,
   },
   {
@@ -114,7 +114,7 @@ export const menuItems: MenuItem[] = [
     description: "Fresh charcoal-grilled salmon with lemon butter sauce and seasonal sautéed vegetables.",
     price: 720,
     category: "Mains",
-    image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?q=60&w=640&auto=format&fit=crop",
     featured: true,
     badge: "New",
   },
@@ -124,7 +124,7 @@ export const menuItems: MenuItem[] = [
     description: "Local lamb cooked twelve hours over a low flame with aromatic herbs, served with saffron rice and pistachio.",
     price: 950,
     category: "Mains",
-    image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-302",
@@ -132,7 +132,7 @@ export const menuItems: MenuItem[] = [
     description: "Tender chicken breast stuffed with cheese and fresh herbs, cooked in a cream sauce with Gruyère and mashed potato.",
     price: 490,
     category: "Mains",
-    image: "https://images.unsplash.com/photo-1532550907401-a500c9a57435?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1532550907401-a500c9a57435?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-303",
@@ -140,7 +140,7 @@ export const menuItems: MenuItem[] = [
     description: "Italian arborio rice cooked in wild mushroom stock with aged parmesan and aromatic truffle oil.",
     price: 520,
     category: "Mains",
-    image: "https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?q=60&w=640&auto=format&fit=crop",
   },
 
   // 4. Grills
@@ -150,7 +150,7 @@ export const menuItems: MenuItem[] = [
     description: "Local lamb grilled over charcoal, rubbed with aged Eastern spices, served with roast potatoes and rosemary sauce.",
     price: 950,
     category: "Grills",
-    image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1544025162-d76694265947?q=60&w=640&auto=format&fit=crop",
     featured: true,
     badge: "Most ordered",
   },
@@ -160,7 +160,7 @@ export const menuItems: MenuItem[] = [
     description: "A generous selection of black Angus kebab, lamb chops and shish taouk grilled over charcoal.",
     price: 1450,
     category: "Grills",
-    image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=60&w=640&auto=format&fit=crop",
     badge: "For sharing",
   },
   {
@@ -169,7 +169,7 @@ export const menuItems: MenuItem[] = [
     description: "Minced Angus seasoned with onion, parsley and aged spices, served with grilled bread and vegetables.",
     price: 680,
     category: "Grills",
-    image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-403",
@@ -177,7 +177,7 @@ export const menuItems: MenuItem[] = [
     description: "Tender chicken marinated in yoghurt, lemon and herbs, charcoal-grilled and served with our garlic sauce.",
     price: 480,
     category: "Grills",
-    image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-404",
@@ -185,7 +185,7 @@ export const menuItems: MenuItem[] = [
     description: "A 350 g Angus rib-eye, grilled to your liking with black pepper sauce and potato wedges.",
     price: 1150,
     category: "Grills",
-    image: "https://images.unsplash.com/photo-1546964124-0cce460f38ef?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1546964124-0cce460f38ef?q=60&w=640&auto=format&fit=crop",
   },
 
   // 5. Pizza
@@ -195,7 +195,7 @@ export const menuItems: MenuItem[] = [
     description: "Neapolitan dough fermented 48 hours, topped with truffle cream, fresh burrata, rocket and balsamic.",
     price: 490,
     category: "Pizza",
-    image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1513104890138-7c749659a591?q=60&w=640&auto=format&fit=crop",
     badge: "House favourite",
   },
   {
@@ -204,7 +204,7 @@ export const menuItems: MenuItem[] = [
     description: "Wood-fired pizza with Italian tomato sauce, pepperoni, fresh mozzarella and chilli oil.",
     price: 390,
     category: "Pizza",
-    image: "https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1628840042765-356cda07504e?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-503",
@@ -212,7 +212,7 @@ export const menuItems: MenuItem[] = [
     description: "Traditional Italian dough with San Marzano tomatoes, mozzarella di bufala and fresh basil.",
     price: 320,
     category: "Pizza",
-    image: "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-504",
@@ -220,7 +220,7 @@ export const menuItems: MenuItem[] = [
     description: "A rich blend of mozzarella, gorgonzola, parmesan and Italian Gruyère.",
     price: 420,
     category: "Pizza",
-    image: "https://images.unsplash.com/photo-1573821663912-569905455b1c?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1573821663912-569905455b1c?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-505",
@@ -228,7 +228,7 @@ export const menuItems: MenuItem[] = [
     description: "Grilled chicken with red onion, mozzarella, smoked barbecue sauce and herbs.",
     price: 410,
     category: "Pizza",
-    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=60&w=640&auto=format&fit=crop",
   },
 
   // 6. Burgers
@@ -238,7 +238,7 @@ export const menuItems: MenuItem[] = [
     description: "A 200 g grilled wagyu patty in fresh brioche with aged cheddar, truffle sauce and caramelised onion.",
     price: 580,
     category: "Burgers",
-    image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=60&w=640&auto=format&fit=crop",
     badge: "Chef's signature",
   },
   {
@@ -247,7 +247,7 @@ export const menuItems: MenuItem[] = [
     description: "Pure black Angus with sautéed mushrooms, Swiss cheese and black truffle mayonnaise.",
     price: 460,
     category: "Burgers",
-    image: "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-603",
@@ -255,7 +255,7 @@ export const menuItems: MenuItem[] = [
     description: "Golden crisp chicken breast with melted cheddar, hot maple sauce, lettuce and mayonnaise.",
     price: 360,
     category: "Burgers",
-    image: "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-604",
@@ -263,7 +263,7 @@ export const menuItems: MenuItem[] = [
     description: "Two Angus patties smashed crisp with aged cheddar, pickles and Maison sauce.",
     price: 390,
     category: "Burgers",
-    image: "https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1550547660-d9450f859349?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-605",
@@ -271,7 +271,7 @@ export const menuItems: MenuItem[] = [
     description: "Pure local beef with tomato, lettuce, fresh onion, classic house sauce and crisp fries.",
     price: 380,
     category: "Burgers",
-    image: "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1572802419224-296b0aeee0d9?q=60&w=640&auto=format&fit=crop",
   },
 
   // 7. Desserts
@@ -281,7 +281,7 @@ export const menuItems: MenuItem[] = [
     description: "A hot Valrhona 70% chocolate soufflé with aged Madagascan vanilla ice cream.",
     price: 260,
     category: "Desserts",
-    image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?q=60&w=640&auto=format&fit=crop",
     featured: true,
     badge: "House favourite",
   },
@@ -291,7 +291,7 @@ export const menuItems: MenuItem[] = [
     description: "The classic Eastern dessert baked with edible gold leaf, fine Aleppo pistachio and fresh clotted cream.",
     price: 240,
     category: "Desserts",
-    image: "https://images.unsplash.com/photo-1579372786545-d24232daf58c?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1579372786545-d24232daf58c?q=60&w=640&auto=format&fit=crop",
     badge: "Premium",
   },
   {
@@ -300,7 +300,7 @@ export const menuItems: MenuItem[] = [
     description: "Italian tiramisu layered with coffee-soaked biscuit, soft mascarpone and cocoa.",
     price: 220,
     category: "Desserts",
-    image: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-703",
@@ -308,7 +308,7 @@ export const menuItems: MenuItem[] = [
     description: "A carefully baked New York cheesecake covered in fresh blackberry sauce.",
     price: 250,
     category: "Desserts",
-    image: "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-704",
@@ -316,7 +316,7 @@ export const menuItems: MenuItem[] = [
     description: "Warm Arabian date cake cooked in toffee and caramel, served with vanilla ice cream.",
     price: 210,
     category: "Desserts",
-    image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1587314168485-3236d6710814?q=60&w=640&auto=format&fit=crop",
   },
 
   // 8. Beverages
@@ -326,7 +326,7 @@ export const menuItems: MenuItem[] = [
     description: "A refreshing blend of fresh pomegranate juice, aged rose water, lemon and a touch of gold.",
     price: 160,
     category: "Beverages",
-    image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=60&w=640&auto=format&fit=crop",
     badge: "Maison signature",
   },
   {
@@ -335,7 +335,7 @@ export const menuItems: MenuItem[] = [
     description: "A refreshing mix of fresh mint, lemon, mixed berries and sparkling water.",
     price: 130,
     category: "Beverages",
-    image: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1551024709-8f23befc6f87?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-803",
@@ -343,7 +343,7 @@ export const menuItems: MenuItem[] = [
     description: "100% fresh juice with no added sugar, from the best oranges and nourishing carrots.",
     price: 95,
     category: "Beverages",
-    image: "https://images.unsplash.com/photo-1613478223719-2ab802602423?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1613478223719-2ab802602423?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-804",
@@ -351,7 +351,7 @@ export const menuItems: MenuItem[] = [
     description: "Ethiopian coffee balanced in acidity and flavour, extracted under high pressure.",
     price: 85,
     category: "Beverages",
-    image: "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?q=60&w=640&auto=format&fit=crop",
   },
   {
     id: "item-805",
@@ -359,6 +359,6 @@ export const menuItems: MenuItem[] = [
     description: "A calming blend of chamomile, aromatic flowers and wild mint, served in a fine glass pot.",
     price: 75,
     category: "Beverages",
-    image: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=1000&auto=format&fit=crop",
+    image: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=60&w=640&auto=format&fit=crop",
   },
 ];

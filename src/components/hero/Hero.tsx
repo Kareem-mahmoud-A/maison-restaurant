@@ -8,7 +8,7 @@ export function Hero() {
       {/* High Quality Hero Background Image */}
       <div className="absolute inset-0 z-0">
         <Image
-          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=1600&auto=format&fit=crop"
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=55&w=1600&auto=format&fit=crop"
           alt="Maison, Zamalek"
           fill
           priority
