@@ -154,15 +154,11 @@ maison-restaurant/
 
 ---
 
-## 🌐 Deploying to Vercel
+## 🌐 The live site
 
-The project is ready to deploy as it stands:
+The live site is <https://kareem-mahmoud-a.github.io/maison-restaurant/>, published from the `gh-pages` branch through GitHub Pages. `NEXT_PUBLIC_SITE_URL` in `.env.example` points at that address, so booking and share links resolve against it.
 
-1. Push the repository to GitHub, GitLab or Bitbucket.
-2. In [Vercel](https://vercel.com/), choose **Add New Project**.
-3. Select the repository.
-4. Under **Environment Variables**, add `NEXT_PUBLIC_SITE_URL` with the public URL.
-5. Press **Deploy**. Vercel builds the project and generates the static routes.
+An older Vercel project for this repository still exists but is not maintained and serves a build from before the Next.js rewrite; the GitHub Pages site above is the current one.
 
 ---
 
